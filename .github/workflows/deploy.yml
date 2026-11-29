@@ -21,7 +21,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
       - name: Unzip project
-        run: unzip -o monio-planner-v3.0.zip
+        run: unzip -o Monio-planner-v3.1.zip
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
