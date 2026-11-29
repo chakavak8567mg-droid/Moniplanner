@@ -28,7 +28,9 @@ jobs:
           node-version: 20
       - name: Install dependencies
         working-directory: ./habit-planner-react
-        run: npm install
+        run: |
+          sed -i 's/10.4.47/8.4.47/g' package.json
+          npm install
       - name: Build
         working-directory: ./habit-planner-react
         run: npm run build
@@ -46,4 +48,4 @@ jobs:
     steps:
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-page s@v4
