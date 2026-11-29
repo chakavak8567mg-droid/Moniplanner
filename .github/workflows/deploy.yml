@@ -21,7 +21,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
       - name: Unzip project
-        run: unzip -o Monio-planner-v3.1.zip
+        run: unzip -o Monio-planner-v3.4.zip
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
@@ -46,4 +46,4 @@ jobs:
     steps:
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-page s@v4
